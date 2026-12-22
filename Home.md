@@ -3,4 +3,4 @@ tablewright does tabletop RPG table work for Pathfinder 2e, Starfinder 2e and D&
 - [Getting started](Getting-Started): what to install, then the plugin, then a first encounter check.
 - [Troubleshooting](Troubleshooting): errors and their fixes.
 - [Command list](Command-List): every command of `tt.py` 0.47.0 with its options, from the tool's own help.
-- The [README](https://github.com/m4bwav/tablewright#readme) lists every command.
+- The [README](https://github.com/m4bwav/tablewright#readme) has the overview.
