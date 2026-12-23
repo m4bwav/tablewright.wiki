@@ -36,3 +36,18 @@ next band: severe needs 10 XP more
 ```
 
 Or ask the agent: "is this fight too hard for my level 3 party?". Your characters and notes go in `TABLEWRIGHT_HOME` (default `~/.tablewright`).
+
+## Find a command
+
+There are 177. `tt.py about` lists them by task, and `tt.py about NAME` says what one reads, with its fields and modes (since 0.48.0):
+
+```sh
+python tablewright/scripts/tt.py about groupcheck
+```
+
+```text
+groupcheck: group check tier and where each result starts
+- `tt.py groupcheck --party 4 --successes 2` (or `--roll --dc 12 --bonus 2,5 --seed N`): more than half, some or none, and where each result starts the next scene.
+```
+
+`tt.py NAME --help` prints the options. The notes of all commands are in [commands.md](https://github.com/m4bwav/tablewright/blob/main/skills/tablewright/references/commands.md), and the [command list](Command-List) has every option.
